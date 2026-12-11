@@ -1,0 +1,23 @@
+[
+  {
+    "id": "seed-1",
+    "name": "Dadi & Dada Ji",
+    "relation": "Elders & Blessings",
+    "message": "May Lord Ganesha bless Shanti Niketan with endless laughter, good health, and prosperity for generations to come!",
+    "createdAt": "2026-12-10T08:00:00.000Z"
+  },
+  {
+    "id": "seed-2",
+    "name": "Vikram & Meera Kapoor",
+    "relation": "New Delhi",
+    "message": "Heartiest congratulations on your beautiful new home! Wishing you warmth, peace, and joyful memories.",
+    "createdAt": "2026-12-10T12:30:00.000Z"
+  },
+  {
+    "id": "seed-3",
+    "name": "Rohan & Priya Verma",
+    "relation": "Family Friends",
+    "message": "Excited to join you for the Kalash Yatra and Maha Prasad! May every corner of your home shine with positivity.",
+    "createdAt": "2026-12-10T17:15:00.000Z"
+  }
+]
