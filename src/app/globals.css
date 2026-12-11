@@ -1,0 +1,424 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="royal"] {
+  --background: #fffdf7;
+  --foreground: #2c1810;
+  --maroon: #7a1c1c;
+  --maroon-dark: #4e0f0f;
+  --saffron: #e67e22;
+  --saffron-soft: #fef3e2;
+  --gold: #d4af37;
+  --gold-soft: #f5e6b3;
+  --cream: #faf4e4;
+  --hero-arch-from: #7a1c1c;
+  --hero-arch-via: #611414;
+  --hero-arch-to: #470d0d;
+  --theme-glow: rgba(212, 175, 55, 0.25);
+  --theme-ambient-1: rgba(230, 126, 34, 0.14);
+  --theme-ambient-2: rgba(212, 175, 55, 0.18);
+}
+
+[data-theme="utsav"] {
+  --background: #fff9ee;
+  --foreground: #331907;
+  --maroon: #b83b0b;
+  --maroon-dark: #7c2304;
+  --saffron: #f39c12;
+  --saffron-soft: #fff0d1;
+  --gold: #e8a317;
+  --gold-soft: #fde6aa;
+  --cream: #fdf0d5;
+  --hero-arch-from: #b83b0b;
+  --hero-arch-via: #962c06;
+  --hero-arch-to: #6e1c02;
+  --theme-glow: rgba(243, 156, 18, 0.3);
+  --theme-ambient-1: rgba(243, 156, 18, 0.2);
+  --theme-ambient-2: rgba(230, 126, 34, 0.18);
+}
+
+[data-theme="peacock"] {
+  --background: #f8fbf9;
+  --foreground: #122922;
+  --maroon: #0f4c3a;
+  --maroon-dark: #093327;
+  --saffron: #c9922b;
+  --saffron-soft: #eef7f3;
+  --gold: #d4af37;
+  --gold-soft: #f5e8bc;
+  --cream: #edf5f1;
+  --hero-arch-from: #0f4c3a;
+  --hero-arch-via: #0b3c2e;
+  --hero-arch-to: #06281e;
+  --theme-glow: rgba(15, 76, 58, 0.22);
+  --theme-ambient-1: rgba(15, 76, 58, 0.12);
+  --theme-ambient-2: rgba(212, 175, 55, 0.2);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-ivory: #fffdf7;
+  --color-cream: #faf4e4;
+  --color-maroon: #7a1c1c;
+  --color-maroon-dark: #571212;
+  --color-saffron: #e67e22;
+  --color-gold: #d4af37;
+  --font-serif: var(--font-playfair), Georgia, serif;
+  --font-sans: var(--font-poppins), system-ui, sans-serif;
+  --font-devanagari: var(--font-devanagari), var(--font-poppins), sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-poppins), system-ui, sans-serif;
+  background-image:
+    radial-gradient(circle at 10% 6%, var(--theme-ambient-1) 0%, transparent 38%),
+    radial-gradient(circle at 90% 14%, var(--theme-ambient-2) 0%, transparent 36%),
+    radial-gradient(circle at 50% 55%, var(--theme-glow) 0%, transparent 56%),
+    radial-gradient(circle at 18% 90%, var(--theme-ambient-2) 0%, transparent 42%);
+  background-attachment: fixed;
+  transition: background-color 0.45s ease, color 0.35s ease;
+}
+
+.font-heading {
+  font-family: var(--font-playfair), Georgia, serif;
+}
+
+.font-devanagari {
+  font-family: var(--font-devanagari), var(--font-poppins), sans-serif;
+}
+
+/* Theme-reactive utility classes */
+.theme-primary-bg {
+  background: linear-gradient(
+    145deg,
+    var(--hero-arch-from) 0%,
+    var(--hero-arch-via) 52%,
+    var(--hero-arch-to) 100%
+  );
+}
+
+.theme-primary-text {
+  color: var(--maroon);
+}
+
+.theme-accent-text {
+  color: var(--saffron);
+}
+
+.theme-surface-soft {
+  background-color: var(--cream);
+}
+
+/* Subtle traditional Indian silk lattice pattern */
+.bg-jali-pattern {
+  background-image:
+    radial-gradient(rgba(212, 175, 55, 0.16) 1.1px, transparent 1.1px),
+    radial-gradient(rgba(122, 28, 28, 0.06) 1.1px, transparent 1.1px);
+  background-size: 26px 26px;
+  background-position: 0 0, 13px 13px;
+}
+
+/* Luxury double-bordered festive invitation frame with ambient outer halo */
+.festive-frame {
+  position: relative;
+  border: 1.5px solid rgba(212, 175, 55, 0.78);
+  box-shadow:
+    0 26px 65px -16px var(--theme-glow),
+    0 10px 28px -10px rgba(212, 175, 55, 0.3),
+    inset 0 0 0 6px rgba(255, 253, 247, 0.94),
+    inset 0 0 0 8px rgba(212, 175, 55, 0.48);
+}
+
+@keyframes border-aura {
+  0%,
+  100% {
+    box-shadow:
+      0 26px 65px -16px var(--theme-glow),
+      0 10px 28px -10px rgba(212, 175, 55, 0.28),
+      inset 0 0 0 6px rgba(255, 253, 247, 0.94),
+      inset 0 0 0 8px rgba(212, 175, 55, 0.45);
+  }
+  50% {
+    box-shadow:
+      0 30px 75px -12px var(--theme-glow),
+      0 12px 36px -6px rgba(230, 126, 34, 0.38),
+      inset 0 0 0 6px rgba(255, 253, 247, 0.96),
+      inset 0 0 0 8px rgba(212, 175, 55, 0.72);
+  }
+}
+
+.animate-frame-aura {
+  animation: border-aura 5s ease-in-out infinite;
+}
+
+/* Interactive festive card lift & golden sheen */
+.festive-card {
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s ease;
+}
+
+.festive-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.48) 45%,
+    rgba(212, 175, 55, 0.16) 52%,
+    transparent 75%
+  );
+  transform: translateX(-120%);
+  transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.festive-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 38px -14px var(--theme-glow);
+  border-color: rgba(230, 126, 34, 0.8);
+}
+
+.festive-card:hover::after {
+  transform: translateX(120%);
+}
+
+/* Glossy CTA shine sweep */
+.btn-shine {
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.25s ease,
+    background-color 0.25s ease;
+}
+
+.btn-shine::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.32),
+    transparent
+  );
+  transform: skewX(-20deg);
+  transition: left 0.65s ease;
+  pointer-events: none;
+}
+
+.btn-shine:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px -10px var(--theme-glow);
+}
+
+.btn-shine:hover::before {
+  left: 135%;
+}
+
+/* Shimmering metallic gold text */
+@keyframes gold-shimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.text-gold-shimmer {
+  background: linear-gradient(
+    90deg,
+    var(--maroon) 0%,
+    #b8860b 28%,
+    var(--saffron) 50%,
+    #b8860b 72%,
+    var(--maroon) 100%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gold-shimmer 6s ease-in-out infinite;
+}
+
+@keyframes diya-flicker {
+  0%,
+  100% {
+    opacity: 0.9;
+    transform: scale(1) rotate(-1deg);
+    filter: drop-shadow(0 0 6px rgba(243, 156, 18, 0.65));
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.1) rotate(1.5deg);
+    filter: drop-shadow(0 0 14px rgba(249, 231, 159, 0.95));
+  }
+}
+
+.animate-diya {
+  animation: diya-flicker 2.4s ease-in-out infinite;
+  transform-origin: center bottom;
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 65s linear infinite;
+}
+
+@keyframes spin-reverse-slow {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+.animate-spin-reverse-slow {
+  animation: spin-reverse-slow 90s linear infinite;
+}
+
+@keyframes bell-sway {
+  0%,
+  100% {
+    transform: rotate(-2.5deg);
+  }
+  50% {
+    transform: rotate(2.5deg);
+  }
+}
+
+.animate-bell-sway {
+  animation: bell-sway 4s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: top center;
+}
+
+@keyframes float-gentle {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-float-gentle {
+  animation: float-gentle 4.2s ease-in-out infinite;
+}
+
+@keyframes sparkle-twinkle {
+  0%,
+  100% {
+    opacity: 0.25;
+    transform: scale(0.85);
+  }
+  50% {
+    opacity: 0.95;
+    transform: scale(1.25);
+  }
+}
+
+.animate-twinkle {
+  animation: sparkle-twinkle 3.2s ease-in-out infinite;
+}
+
+@keyframes petal-drift {
+  0% {
+    transform: translateY(-8%) translateX(0px) rotate(0deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.72;
+  }
+  85% {
+    opacity: 0.55;
+  }
+  100% {
+    transform: translateY(108vh) translateX(28px) rotate(240deg);
+    opacity: 0;
+  }
+}
+
+.animate-petal {
+  animation: petal-drift linear infinite;
+}
+
+@keyframes modal-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-modal-pop {
+  animation: modal-pop 0.24s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-diya,
+  .animate-spin-slow,
+  .animate-spin-reverse-slow,
+  .animate-bell-sway,
+  .animate-float-gentle,
+  .animate-twinkle,
+  .animate-petal,
+  .animate-frame-aura,
+  .text-gold-shimmer {
+    animation: none !important;
+  }
+  .festive-card,
+  .btn-shine {
+    transition: none !important;
+  }
+}
+
+/* Custom warm scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--cream);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(122, 28, 28, 0.38);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(122, 28, 28, 0.6);
+}

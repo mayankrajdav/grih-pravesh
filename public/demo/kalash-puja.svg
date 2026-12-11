@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="100%" stop-color="#F8E7C9"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="45%" r="45%">
+      <stop offset="0%" stop-color="#F39C12" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#F39C12" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg1)"/>
+  <circle cx="400" cy="270" r="240" fill="url(#glow1)"/>
+  <rect x="28" y="28" width="744" height="544" rx="24" fill="none" stroke="#D4AF37" stroke-width="3" stroke-dasharray="8 6"/>
+  <g transform="translate(400,290)">
+    <path d="M0,-95 C-42,-130 -88,-110 -95,-72 C-58,-58 -24,-66 0,-95 Z" fill="#2E6F40"/>
+    <path d="M0,-95 C42,-130 88,-110 95,-72 C58,-58 24,-66 0,-95 Z" fill="#2E6F40"/>
+    <path d="M0,-105 C-18,-145 18,-145 0,-105 Z" fill="#3B874F"/>
+    <circle cx="0" cy="-115" r="34" fill="#7D421D" stroke="#D4AF37" stroke-width="4"/>
+    <path d="M-56,-72 L56,-72 L46,-46 C86,-18 86,58 44,90 L-44,90 C-86,58 -86,-18 -46,-46 Z" fill="#E67E22" stroke="#7A1C1C" stroke-width="5"/>
+    <rect x="-62" y="-82" width="124" height="16" rx="8" fill="#D4AF37" stroke="#7A1C1C" stroke-width="3"/>
+    <circle cx="0" cy="18" r="26" fill="#FFFDF7" stroke="#7A1C1C" stroke-width="4"/>
+    <text x="0" y="27" text-anchor="middle" font-size="28" fill="#7A1C1C" font-family="serif">ॐ</text>
+  </g>
+  <text x="400" y="485" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#7A1C1C" font-weight="bold">Sacred Kalash Sthapana</text>
+  <text x="400" y="520" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#7A1C1C" opacity="0.75">Sample Preview — Upload live photos via /admin</text>
+</svg>

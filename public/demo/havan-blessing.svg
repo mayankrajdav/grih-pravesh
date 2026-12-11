@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FEF5E7"/>
+      <stop offset="100%" stop-color="#FDEBD0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="620" fill="url(#bg3)"/>
+  <rect x="28" y="28" width="744" height="564" rx="24" fill="none" stroke="#D4AF37" stroke-width="3"/>
+  <g transform="translate(400,320)">
+    <!-- Sacred Havan Kund -->
+    <polygon points="-130,30 130,30 95,95 -95,95" fill="#7A1C1C" stroke="#D4AF37" stroke-width="4"/>
+    <polygon points="-155,10 155,10 130,30 -130,30" fill="#9A2727" stroke="#D4AF37" stroke-width="3"/>
+    <!-- Sacred Flames -->
+    <path d="M0,-145 C48,-72 68,-12 0,10 C-68,-12 -48,-72 0,-145 Z" fill="#E67E22"/>
+    <path d="M-45,-95 C-15,-55 -10,-15 -45,10 C-75,-15 -70,-55 -45,-95 Z" fill="#D35400" opacity="0.85"/>
+    <path d="M45,-95 C75,-55 70,-15 45,10 C15,-15 10,-55 45,-95 Z" fill="#D35400" opacity="0.85"/>
+    <path d="M0,-95 C26,-45 36,-8 0,10 C-36,-8 -26,-45 0,-95 Z" fill="#F9E79F"/>
+  </g>
+  <text x="400" y="495" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#7A1C1C" font-weight="bold">Pavitra Havan &amp; Purnahuti</text>
+  <text x="400" y="530" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#7A1C1C" opacity="0.75">Sample Preview — Upload live photos via /admin</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 950">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7A1C1C"/>
+      <stop offset="100%" stop-color="#4A0F0F"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="950" fill="url(#bg2)"/>
+  <rect x="34" y="34" width="732" height="882" rx="28" fill="none" stroke="#D4AF37" stroke-width="3"/>
+  <g transform="translate(400,410)">
+    <circle r="210" fill="none" stroke="#D4AF37" stroke-width="2" stroke-dasharray="6 6"/>
+    <circle r="155" fill="none" stroke="#E67E22" stroke-width="3"/>
+    <g fill="#E67E22" opacity="0.9">
+      <circle cx="0" cy="-185" r="26"/><circle cx="131" cy="-131" r="26"/><circle cx="185" cy="0" r="26"/>
+      <circle cx="131" cy="131" r="26"/><circle cx="0" cy="185" r="26"/><circle cx="-131" cy="131" r="26"/>
+      <circle cx="-185" cy="0" r="26"/><circle cx="-131" cy="-131" r="26"/>
+    </g>
+    <g fill="#F5B041">
+      <circle cx="0" cy="-185" r="12"/><circle cx="131" cy="-131" r="12"/><circle cx="185" cy="0" r="12"/>
+      <circle cx="131" cy="131" r="12"/><circle cx="0" cy="185" r="12"/><circle cx="-131" cy="131" r="12"/>
+      <circle cx="-185" cy="0" r="12"/><circle cx="-131" cy="-131" r="12"/>
+    </g>
+    <circle r="72" fill="#FFFDF7" stroke="#D4AF37" stroke-width="5"/>
+    <path d="M0,-44 C18,-16 26,8 0,34 C-26,8 -18,-16 0,-44 Z" fill="#E67E22"/>
+    <path d="M0,-24 C10,-6 14,8 0,24 C-14,8 -10,-6 0,-24 Z" fill="#F9E79F"/>
+  </g>
+  <text x="400" y="775" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="#FFFDF7" font-weight="bold">Marigold Toran &amp; Rangoli</text>
+  <text x="400" y="818" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#F5E6B3">Sample Preview — Upload live photos via /admin</text>
+</svg>
